@@ -70,7 +70,7 @@ tags:
 
 > The strongest indicator for exam readiness is a change in mindset: boredom, frustration, and desire to see the exam whether pass or fail.
 
-ถ้าอ่าน[โพสต์ก่อนหน้านี้](/posts/oscp-certification-review) จะเห็นว่าผมเลื่อนกำหนดการสอบเข้ามา เหตุผลคือผมเริ่มรู้สึกว่า ถ้าไม่สอบซักที ก็จะไม่สามารถไป focus กับการทำงานตามปกติได้ และรู้สึกเหมือนตัวเองอาจจะ burn out เลยต้องรีบสอบให้มันรู้แล้วรู้รอดไป 😫
+ถ้าอ่าน[โพสต์ก่อนหน้านี้](/posts/oscp-certification-review) จะเห็นว่าผมเลื่อนกำหนดการสอบเข้ามา เหตุผลคือผมเริ่มรู้สึกว่า ถ้าไม่สอบซักที ก็จะไม่สามารถไป focus กับการทำงานตามปกติได้ และรู้สึกเหมือนตัวเองอาจจะ burnout เลยต้องรีบสอบให้มันรู้แล้วรู้รอดไป 😫
 
 ## Kali Setup
 
