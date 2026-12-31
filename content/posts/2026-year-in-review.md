@@ -3,7 +3,7 @@ title: "2026 Year in Review"
 date: 2026-12-31T10:36:10+07:00
 draft: false
 toc: false
-images:
+cover: "/img/2026-year-in-review/cover.png"
 tags:
   - rant
 ---
