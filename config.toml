@@ -53,7 +53,7 @@ enableGitInfo = true
   url  = "https://tryhackme.com/p/suksit"
 
 [params.footer]
-  trademark = 2026
+  trademark = 2027
   rss = true
   copyright = true
   author = true
