@@ -8,7 +8,7 @@ tags: [ "rant", "cybersecurity", "red team", "blue team" ]
 
 ช่วงปลายเดือนที่แล้วได้ทำ PowerPoint เกี่ยวกับเรื่อง Proactive Cybersecurity ใช้ประกอบการเสวนาในที่ทำงาน พอทำไปทำมาก็ตัดส่วนที่เป็นทฤษฎีออกหมด เหลือแค่ส่วนที่เป็นการดำเนินงานจริงๆ ของหน่วยงาน แต่ไหนๆ ก็เสียเวลาทำ diagram แล้วเลยคิดว่าเอามาแปะไว้ในบล็อกก็ยังดี 😅
 
-อันนี้เป็นเนื้อหาที่สรุปมาจาก [The Difference Between Red, Blue, and Purple Teams]((https://danielmiessler.com/study/red-blue-purple-teams/)) ของ Daniel Miessler ซึ่งเข้าใจว่าเค้าต่อยอดจากเรื่องที่ April Wright พูดในงาน Black Hat ปี 2017 ที่ชื่อ [Orange is the New Purple](https://www.blackhat.com/docs/us-17/wednesday/us-17-Wright-Orange-Is-The-New-Purple.pdf) มาอีกที
+อันนี้เป็นเนื้อหาที่สรุปมาจาก [The Difference Between Red, Blue, and Purple Teams](https://danielmiessler.com/study/red-blue-purple-teams/) ของ Daniel Miessler ซึ่งเข้าใจว่าเค้าต่อยอดจากเรื่องที่ April Wright พูดในงาน Black Hat ปี 2017 ที่ชื่อ [Orange is the New Purple](https://www.blackhat.com/docs/us-17/wednesday/us-17-Wright-Orange-Is-The-New-Purple.pdf) มาอีกที
 
 {{< figure src="/img/bad-team/original-triads.png" attr="Orange is the New Purple - Page 11" >}}
 
